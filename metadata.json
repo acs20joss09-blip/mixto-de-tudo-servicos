@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Mixto de Tudo Serviços",
+  "description": "Sistema completo para gestão de serviços, clientes e materiais com geração de orçamentos em PDF, integração com WhatsApp e dashboard analítico.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
